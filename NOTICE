@@ -1,0 +1,28 @@
+KKAI Studio personal edition
+
+This distribution contains a modified version of OhMyGame by WhiteTowerAI
+and its contributors, licensed under the Apache License, Version 2.0.
+Upstream revision: ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b
+Source: https://github.com/WhiteTowerAI/ohmygame
+
+KKAI Studio adds its own workbench, game runtime, sample scenes,
+project import integration, creative tools, launchers and documentation.
+The personal edition is independently branded. References to OhMyGame
+identify the upstream project, services, protocols and plugin ecosystem.
+
+PixelFX by Patch and its contributors is included under the MIT license.
+Upstream revision: 5294518ce7c72e48b6100a744596e0acf57f2826
+Source: https://github.com/patch-gg/pixelfx
+See public/lumen/licenses/pixelfx-MIT.txt and
+public/lumen/licenses/pixelfx-NOTICE.md for credits,
+including the authors of adapted effects. The proprietary gallery font
+is excluded. Third-party packages retain their original licenses.
+
+
+KKAI Studio Lite, public source edition (2026-12-26).
+This edition includes a standalone browser runtime, editing and sharing tools,
+a touch adapter, and seven sample games. Personal project data is excluded.
+OhMyGame source revision ae465347b11e4c15b2e4aefdcf9113cfd4dbaf9b.
+Apache-2.0 text for OhMyGame is included in licenses/OhMyGame-Apache-2.0.txt.
+PixelFX source revision 5294518ce7c72e48b6100a744596e0acf57f2826.
+Artwork is supplied for use with this edition by the project owner.

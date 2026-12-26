@@ -1,0 +1,21 @@
+{
+  "format": "lumen-project",
+  "version": 1,
+  "project": {
+    "genre": "management",
+    "name": "雨巷晚茶",
+    "theme": "ember",
+    "tuning": 2,
+    "customEffect": false,
+    "effect": "embers",
+    "intensity": 60,
+    "speed": 100,
+    "difficulty": "calm",
+    "seed": 127,
+    "pixelFlip": false,
+    "id": "sample-management",
+    "created": 0,
+    "updated": 0,
+    "sample": true
+  }
+}

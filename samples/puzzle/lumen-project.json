@@ -1,0 +1,21 @@
+{
+  "format": "lumen-project",
+  "version": 1,
+  "project": {
+    "genre": "puzzle",
+    "name": "星盘修复室",
+    "theme": "amethyst",
+    "tuning": 2,
+    "customEffect": false,
+    "effect": "rift",
+    "intensity": 60,
+    "speed": 100,
+    "difficulty": "calm",
+    "seed": 127,
+    "pixelFlip": false,
+    "id": "sample-puzzle",
+    "created": 0,
+    "updated": 0,
+    "sample": true
+  }
+}
